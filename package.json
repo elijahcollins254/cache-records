@@ -1,0 +1,18 @@
+{
+  "name": "cache-records",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "suno:login": "START_AT=4 node suno-runner.js",
+    "suno:run": "HEADLESS=1 START_AT=4 node suno-runner.js",
+    "suno:cdp": "CDP_URL=http://127.0.0.1:9222 START_AT=4 node suno-runner.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.65.1"
+  }
+}
